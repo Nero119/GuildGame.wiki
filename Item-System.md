@@ -1,0 +1,1 @@
+This will page will later on explain how the item system works with regards to armour, weapon, consumables, and quest items.
